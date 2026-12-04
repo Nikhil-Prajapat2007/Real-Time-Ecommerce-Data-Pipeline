@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual Environment & Environment Variables
+venv/
+.venv/
+.env
+
+# Logs
+logs/*.log
+*.log
+
+# Data & Checkpoints (for Part 2)
+data/
+lake/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
